@@ -1,0 +1,94 @@
+@media only screen and (min-width: 200px) and (max-width: 575px) {
+  header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    padding: 10px;
+  }
+  .headerLeft {
+    justify-content: center;
+  }
+  .logo {
+    padding: 10px;
+  }
+  .headerAddress {
+    padding: 10px;
+  }
+  .headerAddress h3 {
+    font-size: 15px;
+  }
+  .headerAddress p {
+    font-size: 12px;
+  }
+  .searchBox button {
+    padding: 10px;
+  }
+  .headerbtn {
+    position: fixed;
+    justify-content: center;
+    width: 100%;
+    margin-right: 0px;
+    bottom: 0px;
+    background-color: white;
+  }
+  .banner {
+    display: none;
+  }
+  .orderBanner {
+    flex-direction: column;
+  }
+  .categoryItem {
+    flex-basis: 25%;
+  }
+  .productItem {
+    flex-basis: 32%;
+  }
+  .productSection {
+    padding: 30px 10px;
+  }
+  .productRow {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+  .productItem {
+    flex-basis: 48%; /* two items per row */
+    margin-bottom: 15px;
+  }
+  .productImg img {
+    width: 90%;
+  }
+  .productImg p img {
+    width: 12px;
+  }
+  .productContent h5 {
+    font-size: 14px;
+    height: auto;
+  }
+  .btnPrice b {
+    font-size: 14px;
+  }
+  .btnPrice button {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  /* footer section */
+  footer {
+    padding-top: 0px;
+  }
+  .footer-mid-row1 {
+    padding: 10px;
+    flex-direction: column;
+  }
+  .categories-heading-right ul {
+    flex-basis: 48%;
+    flex-wrap: wrap;
+  }
+  .footer-mid-row2 {
+    gap: 20px;
+    flex-direction: column;
+  }
+  .footer-mid-row3 {
+    padding: 0px 10px 30px;
+  }
+}
